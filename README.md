@@ -25,3 +25,12 @@ This repository contains **links and original summaries/templates only**. No cop
 
 ## Caveats
 Some sources are landing pages, summaries, drafts, older editions, or search-index-verified only (rate limits) — each row says so. Curricula change; check session/year before citing. Pakistan private-chain (Beaconhouse/LGS/City) schemes were not publicly found and were not invented.
+
+## Author
+
+**M Sohail Abbas Kalyar** — Computer Science Teacher & Lab In-Charge, Flutter/Dart Developer, MS IT in progress.
+
+- LinkedIn: https://www.linkedin.com/in/msohailabbaskalyar/
+- Medium: https://medium.com/@msohailabbaskalyar
+
+
