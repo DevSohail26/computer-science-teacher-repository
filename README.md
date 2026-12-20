@@ -9,6 +9,10 @@ Prepared for **M Sohail Abbas Kalyar**, Computer Science Teacher & Lab In-Charge
 ## Purpose
 One place to plan Computer Studies, ICT and Programming Fundamentals for Classes 6–12: compare how schools/systems worldwide sequence topics, borrow structures (not copyrighted text), and give students legal free books.
 
+## GitHub layout — read this first 
+
+> The full folder structure (`01-policies-and-plans/` to `07-lab-and-safety/`) is inside **`computer-science-teacher-repository.zip`** in this repository — download and extract it (GitHub web upload does not extract ZIP files). `MASTER-INDEX.csv` (120 sources) and `BOOKS-INDEX.csv` (45 open-access books) are also uploaded at the repository root for browsing. The folder paths below refer to the extracted ZIP.
+>
 ## How to use
 1. Start `02-curriculum-maps/Class-6-to-12-Curriculum-Map.md` for term progression (Core + Extension, 30-min periods).
 2. Search `01-policies-and-plans/MASTER-INDEX.csv` by country/grade/topic; open regional .md for caveats.
