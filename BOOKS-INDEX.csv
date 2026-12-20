@@ -1,0 +1,46 @@
+No,Title,AuthorPublisher,LevelGrades,Subject,URL,License,Caveat
+1,Automate the Boring Stuff with Python,Al Sweigart,8–12 teachers,Python automation,https://automatetheboringstuff.com/,CC BY-NC-SA 3.0 US 2nd ed,Print sold; use free online
+2,Python for Everybody: Exploring Data Using Python 3,Charles R. Severance,9–12 teachers,Python data,http://do1.dr-chuck.com/pythonlearn/EN_us/pythonlearn.pdf,CC BY-NC-SA 3.0,PDF; course separate
+3,"Think Python, 2nd edition",Allen B. Downey Green Tea Press,9–12 teachers,Python CS thinking,https://greenteapress.com/wp/think-python-2e,CC BY-NC 3.0,3rd ed exists; verified 2nd
+4,Introduction to Python Programming,OpenStax Rice,10–12 teachers,Python,https://openstax.org/details/books/introduction-python-programming,CC BY-NC-SA 4.0,Intro-college; runner rights-reserved
+5,Invent Your Own Computer Games with Python,Al Sweigart,6–10,Python games,http://inventwithpython.com/IYOCGwP_book1.pdf?1b9ca7,CC BY-NC-SA 3.0 US,Older PDF check version
+6,The Big Book of Small Python Projects,Al Sweigart,8–12,Python projects,https://inventwithpython.com/bigbookpython/,Creative Commons author site check variant,After basic syntax
+7,Cracking Codes with Python,Al Sweigart,8–12,Python ciphers crypto,https://inventwithpython.com/cracking/chapter0.html,CC BY-NC-SA 3.0 US,Classical ciphers not secure real data
+8,Beyond the Basic Stuff with Python,Al Sweigart,11–12 teachers,Intermediate Python Git,https://inventwithpython.com/,CC author all books free online,Catalogue link open title Read Online; no mirrors
+9,How to Think Like a Computer Scientist: Interactive Edition,Runestone Miller & Ranum,9–12,Python CS fundamentals,https://runestone.academy/ns/books/published/thinkcspy/GeneralIntro/ThePythonProgrammingLanguage.html?mode=browsing,Free open-source Runestone,Limited support; chapter link
+10,The Python Tutorial,Python Software Foundation,10–12 teachers,Python reference,https://docs.python.org/release/3.13.0/tutorial/index.html,Free-to-read PSF docs,Python 3.13 pinned
+11,Scratch Programming Playground,Al Sweigart,6–10 ages 8-16,Scratch,https://inventwithscratch.com/book/,CC BY-NC-SA 3.0,Confirm Scratch3 vs 2
+12,Learn to Code with Scratch (MagPi Essentials),MagPi Raspberry Pi,6–9,Scratch,https://www.raspberrypi.com/news/learn-code-scratch-magpis-latest-essentials-e-book/,CC BY-SA-NC 3.0,Older Scratch interface
+13,Wikijunior: Raspberry Pi,Wikibooks,6–8 ages 8-12,Raspberry Pi computing,https://en.wikibooks.org/wiki/Wikijunior:Raspberry_Pi,CC BY-SA Wikibooks,Community; hardware needed some
+14,Scratch,MIT Media Lab Scratch Foundation,6–10,Block programming platform,https://scratch.mit.edu/,Free-to-use,Platform not book; account optional
+15,"Computer Science, Class XI",NCERT India,11,CS Python systems,https://ncert.nic.in/textbook.php?kecs1=0-11,Free official not CC,CBSE; check rationalised ed
+16,"Computer Science, Class XII",NCERT India,12,CS Python SQL networks,https://ncert.nic.in/textbook.php?lecs1=0-13,Free official not CC,CBSE chapter PDFs separate
+17,"Informatics Practices, Class XI",NCERT India,11,ICT Python data,https://ncert.nic.in/textbook.php?keip1=0-8,Free official not CC,CBSE
+18,"Informatics Practices, Class XII",NCERT India,12,ICT SQL data,https://ncert.nic.in/textbook.php?leip1=0-7,Free official not CC,CBSE
+19,Introduction to Computer Science,OpenStax Rice,11–12 teachers,CS fundamentals,https://openstax.org/details/books/introduction-computer-science,CC BY-NC-SA 4.0,Intro-college
+20,Computer Science Unplugged,Bell Witten Fellows,6–8 adaptable,CS without computers,https://classic.csunplugged.org/activities/,CC BY-NC-SA 3.0 2015,Activity book printing
+21,Computer Science Discoveries,Code.org,6–10,CS web physical,http://curriculum.code.org/csd/,Free-to-read curriculum,Teacher account answer keys; hardware
+22,Teach Computing Curriculum,NCCE England,6–11 Years1-11,Computing scheme,https://teachcomputing.org/,Free-to-read reuse unverified,England; account some downloads
+23,BBC Bitesize Computer Science / ICT,BBC,9–11 GCSE,CS/ICT revision,https://www.bbc.co.uk/bitesize,Free-to-read,UK GCSE; home link navigate
+24,AP/College Computer Science Principles,Khan Academy,9–12,CS principles internet data security,https://www.khanacademy.org/computing/ap-computer-science-principles,Free-to-read,Course US AP; account progress
+25,CS50: Introduction to Computer Science,Harvard,11–12 stretch teachers,CS C Python SQL web,https://cs50.harvard.edu/x/,Free-to-read materials,University demanding
+26,"How to Design Programs, 2nd edition",Felleisen et al MIT Press,11–12 stretch teachers,Program design,https://htdp.org/,CC BY-NC-ND 2.0,No derivatives; Racket; print sold
+27,Problem Solving with Algorithms and Data Structures using Python,Miller Ranum Yasinovskyy Runestone,11–12 teachers,Algorithms DS,https://blog.runestone.academy/pages/library.html,CC BY-NC-SA 4.0,Library link scroll; needs Python
+28,Open Data Structures,Pat Morin,12 stretch teachers,Data structures,https://opendatastructures.org/versions/edition-0.1d/ods-cpp.pdf,CC BY LibreTexts CC BY 4.0,Undergraduate teacher ref
+29,Hello World magazine,Raspberry Pi Foundation,Beginner teachers,Computing teaching magazine,http://helloworld.cc,CC BY-NC-SA 3.0 except noted,Magazine; print limited
+30,"Eloquent JavaScript, 4th edition",Marijn Haverbeke,9–12,JavaScript browser Node,https://eloquentjavascript.net/,Text CC BY-NC 3.0 code MIT,Later browser/Node
+31,The Modern JavaScript Tutorial,Ilya Kantor contributors,9–12 teachers,JavaScript,https://javascript.info/,Free-to-read open-source,Paid EPUB optional; select chapters
+32,Interneting Is Hard — HTML & CSS,Oliver James,8–12,HTML CSS,https://www.internetingishard.com/,Free-to-read,14 chapters no CC verified
+33,Learn to Code HTML & CSS,Shay Howe,9–12,HTML CSS,https://learn.shayhowe.com/html-css/,Free-to-read,No CC verified
+34,MDN Learn Web Development,Mozilla MDN,9–12 teachers,HTML CSS JS,https://developer.mozilla.org/,CC BY-SA 2.5+ MDN prose,Home link navigate Learn
+35,Responsive Web Design Certification,freeCodeCamp,9–12,HTML CSS responsive,https://www.freecodecamp.org/learn/responsive-web-design-v9/,Free open-source curriculum,Course account certificate
+36,SQLBolt: Introduction to SQL,SQLBolt,9–12,SQL,https://www.sqlbolt.com/,Free-to-read,Stops before window/CTE
+37,Intro to SQL: Querying and Managing Data,Khan Academy,9–12,SQL,https://www.khanacademy.org/computing/computer-programming/sql/more-advanced-sql-queries/pt/querying-in-subqueries,Free-to-read,Subtopic URL; account progress
+38,Digital Literacy & Well-Being Curriculum,Common Sense Education,6–12 K-12,Digital literacy safety,https://www.commonsense.org/education/digital-literacy,Free schools free-to-read,US examples registration some
+39,Be Internet Awesome Curriculum,Google iKeepSafe,6 teachers grades2-6,Online safety citizenship,https://beinternetawesome.withgoogle.com/educators,CC BY 4.0,Younger adapt older
+40,Introduction to Cybersecurity,Cisco Networking Academy,9–12 teachers,Cybersecurity basics,https://u.cisco.com/courses/introduction-cybersecurity-26628,Free-to-read course,Sign-in 6hr badge not book
+41,GCFGlobal Computer Basics tutorials,GCFGlobal LearnFree,6–10 teachers,ICT basics internet email,https://edu.gcfglobal.org/en/topics/computers,Free-to-read,May redirect LearnFree no CC
+42,Applied Digital Skills,Google for Education,6–12,Digital literacy Docs Sheets Slides,https://support.google.com/googleforeducation/answer/9799929,Free-to-read curriculum,About/help link; video; account class
+43,LibreOffice Getting Started Guide,LibreOffice Documentation,7–12 teachers,Office Writer Calc Impress,https://books.libreoffice.org/en/GS262/GS26200-Preface.html,GPLv3+ or CC BY 4.0+,v26.2 preface; install needed
+44,GCFGlobal Office tutorials,GCFGlobal LearnFree,7–12,Microsoft Office,https://edu.gcfglobal.org/en/topics/office/,Free-to-read,Redirect; check version
+45,Keybr typing trainer,Keybr open-source,6–12,Touch typing,keybr.com,Free-to-use code AGPL-3.0,Ads free; premium optional; account optional
