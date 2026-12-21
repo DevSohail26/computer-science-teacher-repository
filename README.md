@@ -1,5 +1,5 @@
 # Computer Science Teacher Repository — Classes 6 to 12
-Prepared for **M Sohail Abbas Kalyar**, Computer Science Teacher & Lab In-Charge / IT Support, Dar-ul-Madinah, Sargodha. Built 20 December 2026.
+Prepared for **Muhammad Sohail Abbas**, Computer Science Teacher & Lab In-Charge / IT Support, Dar-ul-Madinah, Sargodha. Built 20 December 2026.
 
 ## Counts (verified)
 - Policy/plan/curriculum sources: **120 regional entries, 120 unique URLs** after exact-duplicate deduplication (30 South Asia + 30 UK/Europe + 30 USA/Canada/Australia/NZ + 30 Middle East/Africa/Asia/Global)
@@ -28,9 +28,9 @@ Some sources are landing pages, summaries, drafts, older editions, or search-ind
 
 ## Author
 
-**M Sohail Abbas Kalyar** — Computer Science Teacher & Lab In-Charge, Flutter/Dart Developer, MS IT in progress.
+**Muhammad Sohail Abbas** — Computer Science Teacher & Lab In-Charge, Flutter/Dart Developer, MS IT in progress.
 
 - LinkedIn: https://www.linkedin.com/in/msohailabbaskalyar/
-- Medium: https://medium.com/@msohailabbaskalyar
+- Medium: https://medium.com/@sohailabbaskalyar
 
 
